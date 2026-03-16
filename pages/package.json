@@ -1,11 +1,11 @@
 {
-  "name": "temp-email-pages",
+  "name": "temp-nanfang-cf-email-pages",
   "version": "1.5.0",
   "description": "",
   "main": "index.js",
   "scripts": {
     "dev": "wrangler pages dev",
-    "deploy": "wrangler pages deploy --branch production"
+    "deploy": "wrangler pages deploy --project-name temp-nanfang-cf-email-pages --branch production"
   },
   "keywords": [],
   "author": "",
